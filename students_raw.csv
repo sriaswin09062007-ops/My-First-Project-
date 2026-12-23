@@ -1,0 +1,207 @@
+student_id,age,gender,study_hours,attendance_pct,previous_score,internet,city,final_score
+1001,24,FEMALE ,4.5,83.4,57.3,Yes,Trichy,75.8
+1002,21,Female,2.4,94.1,63.0,Yes,Coimbatore,75.6
+1003,18,Male,5.1,,72.3,Yes,Coimbatore,89.3
+1004,22,F,5.4,86.4,,Yes,coimbatore,85.7
+1005,21,FEMALE ,1.1,59.5,67.8,No,coimbatore,54.3
+1006,21,Female,2.0,79.5,56.0,No,chennai,55.2
+1007,22,Female,4.2,71.6,58.2,No,Chennai,63.9
+1008,24,Female,3.5,67.8,72.4,Yes,Coimbatore,74.5
+1009,19,Male,4.0,71.2,30.1,Yes,chennai,63.2
+1010,20,M,2.7,76.7,40.6,Yes,Madurai,66.3
+1011,18,Female,40.0,89.2,37.8,Yes,Chennai,80.5
+1012,22,F,5.2,66.7,25.0,Yes,chennai,63.8
+1013,20,male,4.1,80.3,49.8,Yes,Coimbatore,64.8
+1014,19,male,,75.2,71.2,Yes,,83.6
+1015,22,Female,4.7,76.7,55.7,No,coimbatore,73.3
+1016,20,Female,2.7,90.0,,Yes,Coimbatore,70.0
+1017,20,F,4.6,85.4,76.3,No,Madurai,78.2
+1018,20,male,2.6,93.4,79.9,Yes,Madurai,78.6
+1019,19,Female,5.3,78.5,59.0,Yes,Madurai,77.3
+1020,18,male,3.9,73.0,80.3,Yes,Chennai,75.7
+1021,23,Male,3.7,77.8,61.4,No,Trichy,71.0
+1022,17,male,3.0,82.4,47.4,Yes,chennai,63.2
+1023,19,Male,5.8,81.8,51.1,Yes,Madurai,81.6
+1024,22,Male,3.8,69.2,37.8,Yes,Madurai,63.9
+1025,18,Female,,80.9,46.7,Yes,chennai,60.9
+1026,22,Male,3.5,82.3,54.6,Yes,Chennai,67.8
+1027,22,Male,4.8,,72.1,No,Coimbatore,91.4
+1028,22,Male,4.5,98.8,85.8,Yes,Coimbatore,84.4
+1029,19,Female,4.6,71.5,39.3,Yes,Trichy,57.0
+1030,17,F,,77.1,65.9,No,Chennai,66.0
+1031,24,Male,7.2,65.4,44.4,Yes,Trichy,81.0
+1032,19,M,3.4,74.1,67.1,No,Madurai,69.2
+1033,23,male,3.2,,58.0,Yes,Coimbatore,69.5
+1034,18,Male,2.8,,32.5,Yes,Chennai,67.5
+1035,18,Male,4.9,72.7,73.9,Yes,Coimbatore,68.2
+1036,23,male,5.7,,50.9,Yes,Coimbatore,79.7
+1037,24,male,3.8,58.5,52.0,No,Chennai,69.6
+1038,23,Female,2.7,78.4,44.0,Yes,Chennai,55.9
+1039,23,male,2.8,69.4,50.2,Yes,,60.0
+1040,18,Male,5.0,74.7,66.4,Yes,Madurai,76.2
+1041,24,Female,5.1,71.2,57.2,Yes,Chennai,71.8
+1042,22,F,4.8,79.1,64.9,No,coimbatore,74.9
+1043,18,Male,3.0,62.4,65.4,No,Madurai,70.6
+1044,18,F,4.3,,79.8,Yes,,87.9
+1045,23,Female,4.2,100.0,54.9,Yes,coimbatore,76.5
+1046,19,F,4.3,67.1,37.8,Yes,Chennai,74.0
+1047,23,Female,,,76.0,Yes,Trichy,83.5
+1048,18,Female,4.3,98.4,55.0,No,chennai,84.1
+1049,19,Male,5.0,100.0,76.7,Yes,Coimbatore,89.4
+1050,19,Male,4.1,68.3,65.8,Yes,Madurai,74.3
+1051,19,F,4.4,76.3,58.0,Yes,Madurai,76.2
+1052,22,Male,4.9,83.4,65.2,No,Chennai,94.1
+1053,24,Male,1.8,97.3,89.3,Yes,Coimbatore,81.8
+1054,24,Male,3.5,,91.2,Yes,coimbatore,76.4
+1055,22,Male,3.3,77.5,61.0,Yes,coimbatore,75.1
+1056,18,male,35.0,87.8,62.4,Yes,Chennai,70.0
+1057,24,Female,3.6,84.3,76.1,Yes,Trichy,76.3
+1058,21,FEMALE ,6.2,76.2,47.3,Yes,Madurai,84.1
+1059,21,Male,,78.7,65.0,Yes, MADURAI,69.1
+1060,22,M,5.5,66.3,59.6,Yes,Chennai,79.3
+1061,23,Female,1.5,77.6,64.7,Yes, MADURAI,62.6
+1062,24,Female,3.5,,47.5,Yes,chennai,68.1
+1063,21,male,4.2,82.3,36.2,No,Chennai,66.4
+1064,21,FEMALE ,4.9,74.4,28.9,Yes,Chennai,56.5
+1065,22,male,5.1,,43.2,Yes,chennai,78.1
+1066,19,Male,5.2,90.1,53.1,Yes,Chennai,75.2
+1067,19,Male,3.5,,55.6,No,Coimbatore,60.1
+1068,22,M,3.3,83.5,89.1,Yes, MADURAI,81.3
+1069,17,Male,5.3,80.5,76.6,Yes,Coimbatore,86.9
+1070,19,F,3.7,80.0,,No,Madurai,61.0
+1071,22,Female,2.1,72.8,65.2,Yes,Madurai,68.7
+1072,24,Female,2.3,83.2,53.9,Yes,Chennai,57.5
+1073,21,male,2.6,,55.7,Yes,coimbatore,63.2
+1074,20,F,,100.0,62.8,Yes,Madurai,80.6
+1075,20,Male,4.2,,69.3,Yes,Chennai,81.9
+1076,22,Male,5.0,83.9,54.9,Yes,Madurai,79.6
+1077,21,M,3.4,72.4,76.0,Yes,coimbatore,69.7
+1078,17,Female,4.2,68.9,42.9,Yes,Chennai,69.9
+1079,21,Male,4.9,91.9,60.1,No,chennai,78.8
+1080,20,Female,3.5,82.6,99.0,Yes,Trichy,76.3
+1081,22,F,4.7,84.8,63.3,Yes,chennai,70.1
+1082,24,male,3.0,62.6,81.5,Yes,coimbatore,72.1
+1083,24,Female,3.5,89.3,,Yes,chennai,73.2
+1084,21,Female,3.4,84.5,68.7,Yes,coimbatore,74.7
+1085,19,Male,,68.9,59.1,Yes,Chennai,61.8
+1086,20,Female,4.7,75.3,57.4,No,Trichy,73.5
+1087,18,Female,3.3,82.6,48.3,Yes,Coimbatore,71.8
+1088,24,Female,4.0,,,No,Coimbatore,67.8
+1089,23,M,4.7,77.1,47.2,No, MADURAI,63.4
+1090,23,Male,4.7,79.0,,Yes,coimbatore,75.3
+1091,19,Male,5.0,77.5,76.3,Yes,Trichy,85.5
+1092,19,Male,3.9,81.5,65.5,Yes,Coimbatore,82.0
+1093,23,male,3.4,94.7,55.7,Yes,Coimbatore,71.0
+1094,21,M,3.9,54.3,66.8,Yes,Madurai,56.9
+1095,22,Male,1.5,77.6,55.4,No,Madurai,47.8
+1096,20,male,1.8,81.8,74.0,Yes,Madurai,64.2
+1097,20,Female,,83.0,,Yes,Chennai,52.3
+1098,22,Female,2.5,76.3,55.0,Yes,Chennai,61.8
+1099,23,FEMALE ,4.6,62.4,30.1,No,Trichy,59.3
+1100,19,Male,2.6,83.3,37.6,Yes,Madurai,58.4
+1101,23,Male,3.4,97.3,80.5,Yes, MADURAI,87.7
+1102,18,Female,5.9,64.7,73.4,Yes,Coimbatore,81.0
+1103,20,Male,3.5,88.6,49.2,Yes,Chennai,65.6
+1104,24,M,5.1,76.7,37.5,Yes,Chennai,73.2
+1105,24,Male,2.6,79.4,15.5,Yes,Chennai,43.6
+1106,24,Male,3.7,69.5,51.8,Yes,coimbatore,69.0
+1107,19,Male,,76.7,96.3,Yes,Chennai,79.4
+1108,23,Female,3.5,93.0,66.5,Yes,Coimbatore,76.3
+1109,24,Male,5.3,85.8,51.6,Yes, MADURAI,87.0
+1110,24,Male,1.4,97.3,67.0,Yes,coimbatore,64.7
+1111,17,male,4.7,91.8,36.6,Yes,Chennai,82.6
+1112,22,Female,4.4,84.4,55.5,Yes,Chennai,74.4
+1113,24,Female,3.1,97.4,61.5,Yes,Chennai,68.0
+1114,23,Male,1.8,84.4,58.7,Yes,Chennai,64.0
+1115,18,Female,4.1,88.3,,Yes,Chennai,75.4
+1116,23,Male,3.2,77.0,65.2,Yes,Coimbatore,67.3
+1117,17,M,4.3,80.7,,Yes, MADURAI,81.2
+1118,20,Male,4.0,73.0,49.7,No,Coimbatore,68.4
+1119,22,male,6.4,89.9,73.5,Yes,Coimbatore,90.1
+1120,20,FEMALE ,3.6,68.2,84.4,Yes,Chennai,82.5
+1121,22,Male,60.0,87.8,45.4,Yes,chennai,69.1
+1122,18,Male,4.3,78.1,46.7,Yes,Coimbatore,77.6
+1123,21,Male,4.3,91.7,80.0,Yes,chennai,88.1
+1124,22,M,6.0,87.5,57.1,Yes,coimbatore,91.7
+1125,22,Male,5.3,98.2,81.1,No,Madurai,80.0
+1126,19,male,4.5,87.3,53.4,Yes,Chennai,74.4
+1127,19,F,6.2,64.3,81.8,Yes,Chennai,84.4
+1128,19,male,2.2,79.3,62.0,Yes,Madurai,66.1
+1129,20,Female,3.0,68.3,63.9,Yes,coimbatore,64.6
+1130,21,FEMALE ,2.6,74.8,83.5,Yes,Madurai,73.1
+1131,19,Male,3.4,95.1,54.6,Yes,Trichy,82.3
+1132,20,Female,1.9,86.4,45.9,Yes,Coimbatore,59.3
+1133,19,Female,5.0,73.0,53.3,No,Chennai,74.0
+1134,18,FEMALE ,3.7,69.9,66.8,Yes,,71.2
+1135,22,Female,1.8,80.3,36.5,Yes,Trichy,55.2
+1136,23,male,2.5,67.8,69.6,Yes,Trichy,66.8
+1137,19,Male,,,51.9,Yes,Madurai,74.2
+1138,23,FEMALE ,5.3,83.1,77.2,Yes,Chennai,93.1
+1139,21,Female,,91.6,24.1,Yes,Trichy,87.6
+1140,18,Female,8.4,86.1,48.2,No,Chennai,91.9
+1141,19,FEMALE ,4.6,57.1,,Yes, MADURAI,65.4
+1142,17,Female,2.5,83.0,47.6,Yes,Chennai,57.2
+1143,17,Female,0.8,80.7,63.7,Yes,Chennai,59.0
+1144,19,Female,4.4,84.1,57.3,Yes,Coimbatore,80.8
+1145,20,Male,2.8,96.2,56.2,Yes,Coimbatore,75.0
+1146,23,Female,3.4,,57.6,Yes,Coimbatore,66.1
+1147,18,Male,3.1,74.1,63.1,Yes,Madurai,73.5
+1148,23,Male,3.8,85.9,44.9,Yes,coimbatore,71.6
+1149,18,male,5.6,64.2,70.6,No,Coimbatore,84.8
+1150,18,Female,4.2,94.8,,Yes,Coimbatore,83.6
+1151,22,Female,3.8,83.7,65.8,No,Madurai,71.2
+1152,23,Female,2.4,88.5,68.3,Yes,Chennai,72.7
+1153,21,Female,1.5,74.3,,Yes,,47.0
+1154,17,M,3.3,88.1,90.5,Yes,Chennai,85.1
+1155,17,FEMALE ,3.9,90.7,58.7,No,,54.5
+1156,20,FEMALE ,6.7,82.3,55.4,Yes,Chennai,77.8
+1157,20,Female,4.2,82.3,48.7,No,coimbatore,70.9
+1158,24,Female,5.5,82.7,44.5,Yes,Coimbatore,79.1
+1159,19,Female,3.3,71.4,,Yes, MADURAI,56.0
+1160,18,Female,2.2,78.5,46.7,No,Coimbatore,53.4
+1161,24,Female,2.6,78.5,58.9,Yes,Chennai,73.1
+1162,18,M,,83.8,65.0,No,chennai,65.8
+1163,17,Female,7.2,90.0,60.8,Yes,Coimbatore,100.0
+1164,20,Female,2.8,69.4,48.5,Yes,Trichy,61.3
+1165,20,Female,5.3,78.7,73.5,Yes,Madurai,86.9
+1166,21,Female,2.6,94.8,71.1,Yes,Coimbatore,82.7
+1167,24,Male,5.4,72.6,57.6,Yes,chennai,79.0
+1168,24,Male,4.6,71.8,50.2,Yes,,66.5
+1169,19,F,3.8,82.0,,Yes,Madurai,75.8
+1170,24,Female,3.9,88.4,62.8,Yes,Trichy,76.4
+1171,22,Male,3.0,80.1,38.3,Yes,Trichy,54.6
+1172,17,Female,4.7,93.3,59.0,Yes,coimbatore,79.2
+1173,24,F,3.3,88.6,63.9,Yes,Madurai,70.3
+1174,18,Male,2.2,88.4,,Yes,Madurai,67.0
+1175,21,male,2.1,,62.8,Yes,chennai,67.0
+1176,23,FEMALE ,4.3,100.0,38.2,Yes,Coimbatore,71.5
+1177,18,Female,6.4,77.9,80.0,Yes,Trichy,91.9
+1178,19,M,4.2,60.0,78.7,No,Coimbatore,74.7
+1179,20,Male,3.8,96.0,56.2,Yes,Chennai,78.8
+1180,24,FEMALE ,4.4,75.4,65.5,Yes,Trichy,71.8
+1181,18,Female,6.0,81.1,23.9,Yes,Chennai,66.4
+1182,22,FEMALE ,4.3,93.1,42.7,Yes,Chennai,78.2
+1183,20,Female,3.4,64.0,55.6,Yes,Coimbatore,63.4
+1184,17,Male,5.7,67.5,43.9,Yes,Trichy,66.7
+1185,22,Male,4.6,64.0,70.7,No, MADURAI,76.0
+1186,23,M,6.3,,90.0,Yes,Madurai,96.3
+1187,21,Female,4.3,84.4,42.4,Yes,Chennai,62.8
+1188,18,Male,2.2,85.2,47.4,No,coimbatore,60.0
+1189,18,F,1.9,82.8,63.5,Yes,Chennai,69.1
+1190,20,male,6.5,65.9,84.2,Yes,Chennai,93.3
+1191,21,Female,6.6,56.9,41.7,No,Madurai,75.0
+1192,21,Female,3.7,80.5,63.7,No,Coimbatore,63.9
+1193,18,Male,3.4,75.3,87.3,Yes, MADURAI,81.0
+1194,21,F,6.2,,35.2,Yes,Trichy,76.0
+1195,19,Female,2.3,,40.8,Yes,Trichy,58.1
+1196,22,male,2.7,81.4,53.6,Yes,Chennai,70.0
+1197,23,Female,5.0,87.6,52.2,Yes,Madurai,85.6
+1198,22,Female,3.4,82.3,72.2,Yes,,84.8
+1199,17,Male,4.0,85.3,63.6,Yes,Chennai,83.2
+1200,24,Male,3.8,73.0,33.4,No,Madurai,58.4
+1059,21,Male,,78.7,65.0,Yes, MADURAI,69.1
+1041,24,Female,5.1,71.2,57.2,Yes,Chennai,71.8
+1035,18,Male,4.9,72.7,73.9,Yes,Coimbatore,68.2
+1103,20,Male,3.5,88.6,49.2,Yes,Chennai,65.6
+1185,22,Male,4.6,64.0,70.7,No, MADURAI,76.0
+1199,17,Male,4.0,85.3,63.6,Yes,Chennai,83.2

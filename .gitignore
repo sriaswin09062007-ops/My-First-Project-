@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+boxplot_before.png
+histograms.png
+correlation_heatmap.png
+scatter_study_vs_final.png
+feature_correlation.png
