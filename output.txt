@@ -1,0 +1,117 @@
+Raw shape: (206, 9)
+   student_id  age   gender  ... internet        city  final_score
+0        1001   24  FEMALE   ...      Yes      Trichy         75.8
+1        1002   21   Female  ...      Yes  Coimbatore         75.6
+2        1003   18     Male  ...      Yes  Coimbatore         89.3
+3        1004   22        F  ...      Yes  coimbatore         85.7
+4        1005   21  FEMALE   ...       No  coimbatore         54.3
+
+[5 rows x 9 columns]
+
+Missing values:
+ student_id         0
+age                0
+gender             0
+study_hours       13
+attendance_pct    20
+previous_score    15
+internet           0
+city               8
+final_score        0
+dtype: int64
+
+Duplicate rows: 6
+Shape after cleaning: (200, 9)
+gender
+Male      101
+Female     99
+Name: count, dtype: int64
+city
+Chennai       67
+Coimbatore    58
+Madurai       45
+Trichy        22
+NaN            8
+Name: count, dtype: int64
+
+Missing %:
+ student_id         0.0
+age                0.0
+gender             0.0
+study_hours        6.0
+attendance_pct    10.0
+previous_score     7.5
+internet           0.0
+city               4.0
+final_score        0.0
+dtype: float64
+Total missing now: 0
+
+Q1=3.27, Q3=4.72, limits=(1.10, 6.90)
+7 outlier rows:
+      student_id  study_hours
+10         1011         40.0
+30         1031          7.2
+55         1056         35.0
+120        1121         60.0
+139        1140          8.4
+142        1143          0.8
+162        1163          7.2
+
+Summary statistics:
+        student_id     age  ...  previous_score  final_score
+count      200.00  200.00  ...          200.00       200.00
+mean      1100.50   20.68  ...           59.08        72.71
+std         57.88    2.21  ...           14.80        10.36
+min       1001.00   17.00  ...           15.50        43.60
+25%       1050.75   19.00  ...           49.78        65.95
+50%       1100.50   21.00  ...           58.70        73.20
+75%       1150.25   23.00  ...           66.85        79.78
+max       1200.00   24.00  ...           99.00       100.00
+
+[8 rows x 6 columns]
+
+Average final score by internet:
+ internet
+No     69.66
+Yes    73.45
+Name: final_score, dtype: float64
+
+Average final score by gender:
+ gender
+Female    71.65
+Male      73.74
+Name: final_score, dtype: float64
+
+Correlation with final_score:
+ final_score       1.000
+study_hours       0.576
+previous_score    0.455
+attendance_pct    0.276
+student_id        0.026
+age              -0.063
+Name: final_score, dtype: float64
+
+Feature correlation with final_score:
+ engagement         0.639
+study_hours        0.576
+previous_score     0.455
+result             0.317
+attendance_pct     0.276
+internet           0.145
+city_Coimbatore    0.110
+gender            -0.101
+age               -0.063
+city_Trichy       -0.018
+city_Madurai       0.007
+Name: final_score, dtype: float64
+
+Saved students_ready.csv with shape: (200, 9)
+   engagement  study_hours  ...  gender  final_score
+0    0.517156     0.395358  ...       1         75.8
+1   -0.867126    -1.243835  ...       1         75.6
+2    0.848361     0.863699  ...       0         89.3
+3    1.362396     1.097869  ...       1         85.7
+4   -2.352641    -2.258574  ...       1         54.3
+
+[5 rows x 9 columns]

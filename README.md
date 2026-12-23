@@ -33,6 +33,7 @@ Clean, explore and prepare a Student Performance dataset, step by step.
 - `main.py` — same project as a Python script (run in VS Code)
 - `students_raw.csv` — raw input dataset
 - `students_ready.csv` — cleaned, ML-ready output dataset
+- `output.txt` — console output of running `main.py`
 
 ## How to Run
 
@@ -46,3 +47,12 @@ Or open `Student_Performance_ML_Beginner.ipynb` in Jupyter Notebook / VS Code an
 ## Author
 
 Sri Aswin
+
+## Output
+
+Running `python main.py` prints every step's result (raw shape, missing values,
+duplicates removed, outlier limits, correlations, final dataset shape) and saves
+charts (box plot, histograms, correlation heat-map, scatter plot, feature
+correlation). The full console output is saved in `output.txt`, and all charts
+with outputs are also visible inside the notebook
+`Student_Performance_ML_Beginner.ipynb`.
